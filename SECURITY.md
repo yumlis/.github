@@ -14,7 +14,7 @@ Any other websites, "regional support bots," "airdrop claim pages," or private D
 
 ## 2. Three Golden Player Safety Rules
 
-1. **Never trade in private messages:** All player markets (Honey Shop, Nest Fair, Chef Fair, Cafe Counter) operate strictly inside `https://app.yumlis.com`.
+1. **Never trade in private messages:** All player markets (Honey Shop, Unique 3D Spoons Shop, Nest Fair, Chef Fair, Cafe Counter) operate strictly inside `https://app.yumlis.com`.
 2. **No `$YUM` token before Day 46:** Any token using the ticker `YUM` or `YUMLIS` on decentralized exchanges prior to the official Day 46 announcement in `@yumlieq` (`📢 Announcements & Drop Siren`) is a counterfeit scam.
 3. **Permanent Solana Wallet Protection:** Your personal Solana payout wallet (`Phantom` / `Solflare`) binds **once and forever** in Settings and can never be replaced. Keepers and admins will **never** ask for your recovery seed phrase or login codes.
 

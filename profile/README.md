@@ -35,8 +35,8 @@
 
 **Yumlis** ([`app.yumlis.com`](https://app.yumlis.com)) turns every morning coffee, home-cooked lunch, and midnight snack into a living 3D game with friends:
 
-- 📸 **2-Second AI Plate Camera:** point your phone at real food — your free 3D **👻 Appetite Spirit** recognizes the dish in two seconds, fires back **`😇 Kind Chef`** or **`🌶️ Spicy Roast`** humor (`20,000` handcrafted lines, `100% ED-Safe`), and hides calories behind a **`??? kcal`** scratch duel for your Stories.
-- 🌳 **The 20-Tier World Nest Tree:** catch scarce waves of **Forest Chests**, harvest drops of **`🍯 Golden Nectar`** from branches below, and enjoy the 1-tap **🕊️ Return to the Keeper (`760 💎`)** safety cushion on untouched nests.
+- 📸 **2-Second AI Plate Camera & 12-Style Story Constructor:** point your phone at real food — your free 3D **👻 Appetite Spirit** recognizes the dish in two seconds, fires back **`😇 Kind Chef`** or **`🌶️ Spicy Roast`** humor (`20,000` handcrafted lines, `100% ED-Safe`), and crafts borderless Stories with **`??? kcal`** scratch duels, 3D Spoons, and pose/QR toggles.
+- 🌳 **The 20-Tier World Nest Tree & Collectible 3D Spoons:** catch scarce waves of **Forest Chests**, harvest drops of **`🍯 Golden Nectar`** trickling **downward from upper canopy branches (`Tiers 17–20`) toward the rare Tree Foundation (`Tiers 1–8`)**, enjoy the 1-tap **🕊️ Return to the Keeper (`up to 760 💎`)** safety cushion on untouched nests, and unbox numbered **🥄 3D Spoons** with gameplay perks.
 - 🍽️ **The Grand Kitchen & Real City Cafes:** hatch your **1+3 Chef Squad**, complete the **81-sticker Culinary Album**, brew treats at the **Cafe Counter**, vacation at **🏝️ Yumli-Maldives**, form **🏰 Restaurant Clans**, and onboard real neighborhood coffee shops to the **📍 Favorite Cafes** map!
 
 ---
@@ -54,8 +54,8 @@
 
 | Chapter | Window | Highlights |
 | :--- | :---: | :--- |
-| **🔑 Pre-Launch** | *Before Day 1* | Invite keys (`3 + 3`), free **👻 Appetite Spirit**, `4 + 2` daily camera roasts, `??? kcal` Stories & `🍪 Crumbs`. |
-| **🌳 Phase 1: Nest Tree** | *Days 1 – 45 (+ 24/7)* | 20-tier World Nest Tree, 5 **Forest Chests**, `760 💎` Keeper Return, **Honey Shop**, **Gourmand-VIP** & 45-day **Pioneer Diary**. |
+| **🔑 Pre-Launch** | *Before Day 1* | Invite keys (`3 + 3`), weekly **`20,000 💎` UGC Video Contest**, free **👻 Appetite Spirit**, `4 + 2` daily camera roasts, 12-style `??? kcal` Stories & **🥄 3D Spoons Wardrobe**. |
+| **🌳 Phase 1: Nest Tree** | *Days 1 – 45 (+ 24/7)* | 20-tier World Nest Tree (top-down `🍯 Nectar` flow), 5 **Forest Chests**, **`up to 760 💎`** Keeper Return, **Honey Shop**, **Unique 3D Spoons Shop**, **Nest Fair**, **Gourmand-VIP** & 45-day **Pioneer Diary**. |
 | **🥚 Phase 2: Incubator** | *Day 46* | Hatching across **5 Honey Baskets**, **Genesis Egg #1 (`447` Legends)**, **Rent-a-Nest (`+2 🍯`)**, **Housewarming Baskets** & **Chef Fair**. |
 | **🍽️ Phase 3: Grand Kitchen** | *Day 46+* | Open entry, **1+3 Table Squad**, Levels/Stars/Talents, **81-Sticker Album**, **Barista Apron**, **Maldives**, **`🪙 Yum Coins` (`$YUM`)** & **Cellar Wagon**. |
 | **🏙️ Seasonal Waves** | *Every 3–4 Weeks* | **🥂 Feast Mode**, **🎬 Video Studio**, **🏰 Restaurant Clans**, **👨‍🍳 Chef Festival**, **🎖️ Yumshlen Hat**, **✨ Relics `#1..#250`** & **📍 Favorite Cafes**. |
@@ -75,7 +75,7 @@
 ## 🌐 Verified Official Links & Anti-Scam Shield
 
 > [!CAUTION]
-> **Player Safety First:** All player fairs (**Honey Shop**, **Nest Fair**, **Chef Fair**, **Cafe Counter**) operate **exclusively inside [`https://app.yumlis.com`](https://app.yumlis.com)**. The **`$YUM`** Solana token launches **strictly on Day 46** — any token claiming to be `YUM` before our official Day 46 announcement in [`@yumlieq`](https://t.me/yumlieq) is **100% counterfeit**. Keepers never DM you first!
+> **Player Safety First:** All player fairs (**Honey Shop**, **Unique 3D Spoons Shop**, **Nest Fair**, **Chef Fair**, **Cafe Counter**) operate **exclusively inside [`https://app.yumlis.com`](https://app.yumlis.com)**. The **`$YUM`** Solana token launches **strictly on Day 46** — any token claiming to be `YUM` before our official Day 46 announcement in [`@yumlieq`](https://t.me/yumlieq) is **100% counterfeit**. Keepers never DM you first!
 
 <div align="center">
 
