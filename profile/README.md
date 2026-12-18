@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/logo-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/logo-light.png">
-  <img alt="Yumlis" src="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/logo-light.png" width="340">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.png">
+  <img alt="Yumlis" src="assets/logo-light.png" width="340">
 </picture>
 
 ### Living 3D AI Foodie Pet — Right in Your Mobile Browser
@@ -19,7 +19,7 @@
 <br/>
 
 <a href="https://yumlis.com">
-  <img src="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/hero-quartet.webp" alt="Yumlis Quartet — Belly-Bao, Gulp-Drop, Bro-Coli & King-Chomp" width="100%">
+  <img src="assets/hero-quartet.webp" alt="Yumlis Quartet — Belly-Bao, Gulp-Drop, Bro-Coli & King-Chomp" width="100%">
 </a>
 
 <br/>
@@ -45,7 +45,7 @@
 
 | `Belly-Bao` | `Gulp-Drop` | `Bro-Coli` | `King-Chomp` |
 | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/belly-bao-cutout.webp" width="135" alt="Belly-Bao"> | <img src="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/gulp-drop-cutout.webp" width="135" alt="Gulp-Drop"> | <img src="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/bro-coli-cutout.webp" width="135" alt="Bro-Coli"> | <img src="https://raw.githubusercontent.com/yumlis/.github/main/profile/assets/king-chomp-cutout.webp" width="135" alt="King-Chomp"> |
+| <img src="assets/belly-bao-cutout.webp" width="135" alt="Belly-Bao"> | <img src="assets/gulp-drop-cutout.webp" width="135" alt="Gulp-Drop"> | <img src="assets/bro-coli-cutout.webp" width="135" alt="Bro-Coli"> | <img src="assets/king-chomp-cutout.webp" width="135" alt="King-Chomp"> |
 | 🥟 **Comfort & Bakery**<br/>*Pastries, pasta, dumplings & cozy home meals (`+25%`)* | 💧 **Coffee & Hydration**<br/>*Espresso, tea, water, smoothies & soups (`0.5 E`)* | 🥦 **Protein & Freshness**<br/>*Steaks, fish, eggs, bowls & salads (`+50%`)* | 👑 **Feast Monarch**<br/>*Loves every dish & scales with ingredient variety* |
 
 ---
