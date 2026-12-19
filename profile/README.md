@@ -8,11 +8,11 @@
 
 ### Living 3D AI Foodie Pet — Right in Your Mobile Browser
 
-**2-Second Plate Camera · 20,000 Handcrafted Roasts · Zero App Store Downloads · 100% Zero Food Guilt**
+**Zero App Store Downloads · 2-Second Food Camera · 20,000 Roasts · Free Fun or Real Player Economy**
 
 [![Website](https://img.shields.io/badge/Website-yumlis.com-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yumlis.com)
 [![Play Now](https://img.shields.io/badge/Play_in_Browser-app.yumlis.com-EA580C?style=for-the-badge&logo=safari&logoColor=white)](https://app.yumlis.com)
-[![Player Docs](https://img.shields.io/badge/Encyclopedia-EN_%C2%B7_RU_%C2%B7_FA-0284C7?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/yumlis/docs)
+[![Player Docs](https://img.shields.io/badge/Player_Guide-EN_%C2%B7_RU_%C2%B7_FA-0284C7?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/yumlis/docs)
 [![Telegram Bot](https://img.shields.io/badge/Bot-@yumlis__bot-0EA5E9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yumlis_bot)
 [![Global Hub](https://img.shields.io/badge/Hub-@yumlieq-38BDF8?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yumlieq)
 
@@ -24,58 +24,51 @@
 
 <br/>
 
-**📖 Read the Official Player Guide (`GitHub` + `GitBook`):**  
-[**🇬🇧 English Edition**](https://github.com/yumlis/docs/blob/main/en/README.md) &nbsp;·&nbsp; [**🇷🇺 Энциклопедия на русском**](https://github.com/yumlis/docs/blob/main/ru/README.md) &nbsp;·&nbsp; [**🇮🇷 راهنمای رسمی به فارسی**](https://github.com/yumlis/docs/blob/main/fa/README.md)
+**📖 Read the Simple Player Guide (`15-Second Intro`):**  
+[**🇬🇧 English Guide**](https://github.com/yumlis/docs/blob/main/en/README.md) &nbsp;·&nbsp; [**🇷🇺 Гайд на русском**](https://github.com/yumlis/docs/blob/main/ru/README.md) &nbsp;·&nbsp; [**🇮🇷 راهنمای ساده به فارسی**](https://github.com/yumlis/docs/blob/main/fa/README.md)
 
 </div>
 
 ---
 
-## 🥟 Welcome to the Yumlis Kitchen
+## ⚡ How Yumlis Works in 3 Simple Steps
 
-**Yumlis** ([`app.yumlis.com`](https://app.yumlis.com)) turns every morning coffee, home-cooked lunch, and midnight snack into a living 3D game with friends:
-
-- 📸 **2-Second AI Plate Camera & 12-Style Story Constructor:** point your phone at real food — your free 3D **👻 Appetite Spirit** recognizes the dish in two seconds, fires back **`😇 Kind Chef`** or **`🌶️ Spicy Roast`** humor (`20,000` handcrafted lines, `100% ED-Safe`), and crafts borderless Stories with **`??? kcal`** scratch duels, 3D Spoons, and pose/QR toggles.
-- 🌳 **The 20-Tier World Nest Tree & Collectible 3D Spoons:** catch scarce waves of **Forest Chests**, harvest drops of **`🍯 Golden Nectar`** trickling **downward from upper canopy branches (`Tiers 17–20`) toward the rare Tree Foundation (`Tiers 1–8`)**, enjoy the 1-tap **🕊️ Return to the Keeper (`up to 760 💎`)** safety cushion on untouched nests, and unbox numbered **🥄 3D Spoons** with gameplay perks.
-- 🍽️ **The Grand Kitchen & Real City Cafes:** hatch your **1+3 Chef Squad**, complete the **81-sticker Culinary Album**, brew treats at the **Cafe Counter**, vacation at **🏝️ Yumli-Maldives**, form **🏰 Restaurant Clans**, and onboard real neighborhood coffee shops to the **📍 Favorite Cafes** map!
+1. **📸 Snap Your Real Meal (`app.yumlis.com`):** point your phone camera at coffee, lunch, or a midnight snack — AI recognizes the dish in **2 seconds** and your free 3D mascot cracks a fresh joke (`😇 Kind Chef` or `🌶️ Spicy Roast`, `100%` zero diet guilt).
+2. **🫣 Challenge Friends & Collect Free Chests:** share a **`??? kcal`** scratch duel in Stories (friends guess in 3 seconds right in their browser!) and spend free **`🍪 Crumbs`** on Wardrobe chests for stickers and **🥄 3D Spoons**.
+3. **💎 Play 100% Free — or Join the Player Economy:** plant a **🪺 Nest on the 20-Tier Tree** (live now in Phase 1) to collect **`🍯 Golden Nectar`** dripping down from upper branches, hatch **3D Chefs** on Day 46 to earn **`🪙 $YUM` coins**, trade on player markets, and withdraw **`USDC` on Solana in `0 seconds`**!
 
 ---
 
-## 🎭 Meet the Culinary Quartet
+## 🎭 The Four 3D Chefs *(Unlocks Day 46)*
 
 | `Belly-Bao` | `Gulp-Drop` | `Bro-Coli` | `King-Chomp` |
 | :---: | :---: | :---: | :---: |
 | <img src="assets/belly-bao-cutout.webp" width="135" alt="Belly-Bao"> | <img src="assets/gulp-drop-cutout.webp" width="135" alt="Gulp-Drop"> | <img src="assets/bro-coli-cutout.webp" width="135" alt="Bro-Coli"> | <img src="assets/king-chomp-cutout.webp" width="135" alt="King-Chomp"> |
-| 🥟 **Comfort & Bakery**<br/>*Pastries, pasta, dumplings & cozy home meals (`+25%`)* | 💧 **Coffee & Hydration**<br/>*Espresso, tea, water, smoothies & soups (`0.5 E`)* | 🥦 **Protein & Freshness**<br/>*Steaks, fish, eggs, bowls & salads (`+50%`)* | 👑 **Feast Monarch**<br/>*Loves every dish & scales with ingredient variety* |
+| 🥟 **Bakery & Home Meals**<br/>*Pastries, pasta, burgers & comfort plates (`+25%`)* | 💧 **Coffee & Drinks**<br/>*Espresso, tea, water, smoothies & soups (`0.5 E`)* | 🥦 **Protein & Steaks**<br/>*Meat, fish, eggs, bowls & salads (`+50%`)* | 👑 **Omnivore Monarch**<br/>*Loves every food & pays extra for plate variety* |
 
 ---
 
-## 🗺️ World Roadmap & Four Treasures
+## 📅 Two Clear Stages
 
-| Chapter | Window | Highlights |
-| :--- | :---: | :--- |
-| **🔑 Pre-Launch** | *Before Day 1* | Invite keys (`3 + 3`), weekly **`20,000 💎` UGC Video Contest**, free **👻 Appetite Spirit**, `4 + 2` daily camera roasts, 12-style `??? kcal` Stories & **🥄 3D Spoons Wardrobe**. |
-| **🌳 Phase 1: Nest Tree** | *Days 1 – 45 (+ 24/7)* | 20-tier World Nest Tree (top-down `🍯 Nectar` flow), 5 **Forest Chests**, **`up to 760 💎`** Keeper Return, **Honey Shop**, **Unique 3D Spoons Shop**, **Nest Fair**, **Gourmand-VIP** & 45-day **Pioneer Diary**. |
-| **🥚 Phase 2: Incubator** | *Day 46* | Hatching across **5 Honey Baskets**, **Genesis Egg #1 (`447` Legends)**, **Rent-a-Nest (`+2 🍯`)**, **Housewarming Baskets** & **Chef Fair**. |
-| **🍽️ Phase 3: Grand Kitchen** | *Day 46+* | Open entry, **1+3 Table Squad**, Levels/Stars/Talents, **81-Sticker Album**, **Barista Apron**, **Maldives**, **`🪙 Yum Coins` (`$YUM`)** & **Cellar Wagon**. |
-| **🏙️ Seasonal Waves** | *Every 3–4 Weeks* | **🥂 Feast Mode**, **🎬 Video Studio**, **🏰 Restaurant Clans**, **👨‍🍳 Chef Festival**, **🎖️ Yumshlen Hat**, **✨ Relics `#1..#250`** & **📍 Favorite Cafes**. |
+- **🟢 Live Right Now (Days 1 – 45 — Phase 1):** Invite-key access, free **👻 Appetite Spirit**, weekly `20,000 💎` video contest, 20-tier **World Nest Tree** (`up to 760 💎` return on untouched nests), **Honey Shop**, **3D Spoons**, and the exclusive 45-day **Pioneer Diary**.
+- **🔜 Opens on Day 46 (Phases 2 & 3):** Open entry without keys, hatching **3D Chefs** (via Nests, `+2 🍯` slot rental, or ready Starter Bundles), **`🪙 $YUM`** token on Solana, 81-sticker Album, Barista Cafe, and upcoming **Restaurant Clans** & **real local cafes**!
 
 ---
 
 ## 🗂️ Official Public Repositories
 
-| Repository | Description | Languages |
+| Repository | What You'll Find | Languages |
 | :--- | :--- | :---: |
-| 📘 **[`yumlis/docs`](https://github.com/yumlis/docs)** | **Official Player Encyclopedia** — full gameplay guides, drop odds, roles, Backpack payouts & FAQ (synced live with GitBook) | `EN` · `RU` · `FA` |
-| 🎨 **[`yumlis/brand-kit`](https://github.com/yumlis/brand-kit)** | **Brand & Creator Media Kit** — SVG/PNG logos, app & coin icons, transparent 3D chef cutouts, 4K wallpapers & 48 Telegram stickers | `EN` · `RU` · `FA` |
-| 🔮 **[`yumlis/fair-play`](https://github.com/yumlis/fair-play)** | **Mystery Seal (`SHA-256`) Fair-Play Verifier** ([live browser tool](https://yumlis.github.io/fair-play/)), verified domain registry & Day-46 `$YUM` charter | `EN` · `RU` · `FA` |
+| 📘 **[`yumlis/docs`](https://github.com/yumlis/docs)** | **Player Guide** — simple step-by-step rules, drop tables, referrals, Backpack payouts & FAQ (synced with GitBook) | `EN` · `RU` · `FA` |
+| 🎨 **[`yumlis/brand-kit`](https://github.com/yumlis/brand-kit)** | **Brand & Creator Media Kit** — SVG/PNG logos, app & coin icons, transparent 3D chef cutouts, 4K wallpapers & 48 stickers | `EN` · `RU` · `FA` |
+| 🔮 **[`yumlis/fair-play`](https://github.com/yumlis/fair-play)** | **Provably Fair `SHA-256` Roll Verifier** ([live browser calculator](https://yumlis.github.io/fair-play/)), verified domains & anti-scam rules | `EN` · `RU` · `FA` |
 
 ---
 
-## 🌐 Verified Official Links & Anti-Scam Shield
+## 🛡️ Verified Links & Anti-Scam Warning
 
 > [!CAUTION]
-> **Player Safety First:** All player fairs (**Honey Shop**, **Unique 3D Spoons Shop**, **Nest Fair**, **Chef Fair**, **Cafe Counter**) operate **exclusively inside [`https://app.yumlis.com`](https://app.yumlis.com)**. The **`$YUM`** Solana token launches **strictly on Day 46** — any token claiming to be `YUM` before our official Day 46 announcement in [`@yumlieq`](https://t.me/yumlieq) is **100% counterfeit**. Keepers never DM you first!
+> **Stay Safe:** All trading (**Honey Shop**, **Unique Spoons**, **Nest Fair**, **Chef Fair**) works **only inside [`https://app.yumlis.com`](https://app.yumlis.com)**. No **`$YUM`** token exists before **Day 46** — any `YUM` token before our official Day 46 announcement in [`@yumlieq`](https://t.me/yumlieq) is **100% fake**. Admins never DM you first!
 
 <div align="center">
 
